@@ -110,4 +110,4 @@ This project is released under the [MIT License](LICENSE).
 
 ## Acknowledgements
 
-This notebook series is part of a PhD research project on uncertainty-aware multi-robot intelligence, exploring the intersection of Gaussian probabilistic models, distributed systems, and decentralised coordination.
+This notebook series serves as an introduction to key concepts connecting Gaussian probabilistic models, distributed systems, and decentralised coordination.
